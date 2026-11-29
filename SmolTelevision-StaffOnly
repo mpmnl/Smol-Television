@@ -486,18 +486,34 @@ http://live-icy.dr.dk/A/A08L.mp3
 http://live-icy.dr.dk/A/A29H.mp3
 #EXTINF:-1 tvg-logo="https://i.ibb.co/whRpbNCz/p8.png" group-title="World Radio" is-radio:"true",DR P8 Jazz (Denmark)
 http://live-icy.dr.dk/A/A22L.mp3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLAD-FM (FEBC Daejeon) (South Korea)
+http://mlive2.febc.net:1935/live/djlive/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nqRWpUu.png" group-title="World Radio" is-radio:"true",HLAW-SFM (Andong MBC Radio 1) (South Korea)
 https://live.andongmbc.co.kr/live/amlive/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nqRWpUu.png" group-title="World Radio" is-radio:"true",HLAW-FM (Andong MBC Radio 2) (South Korea)
 https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLAZ-FM (FEBC Jeju) (South Korea)
+http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k6KRTDpW/cbsg.png" group-title="World Radio" is-radio:"true",HLCL-FM (Jeonnam CBS Standard FM) (South Korea)
+https://m-aac.cbs.co.kr/jeonnam/_definst_/jeonnam.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/k6KRTDpW/cbsg.png" group-title="World Radio" is-radio:"true",HLCL-SFM (Gwangju CBS Standard FM) (South Korea)
 https://m-aac.cbs.co.kr/gwangju/_definst_/gwangju.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLDD-FM (FEBC Changwon) (South Korea)
 http://mlive2.febc.net:1935/live/cwlive/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Srsw4Mi.png" group-title="World Radio" is-radio:"true",HLDH-FM (KBC MyFM) (South Korea)
 https://vod.ikbc.co.kr/KBCFM/kbcra_aac/chunklist_w1389710294.m3u8
+#EXTINF:-1 tvg-logo="" group-title="World Radio" is-radio:"true",HLDX-FM (Daejeon CBS Standard FM) (South Korea)
+https://m-aac.cbs.co.kr/daejeon/_definst_/daejeon.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLDY-FM (FEBC Gangwon) (South Korea)
+https://mlive3.febc.net/live5/ydlive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLDZ-FM (FEBC Pohang) (South Korea)
+https://mlive3.febc.net/live5/phlive/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLED-FM (FEBC Gwangju) (South Korea)
 http://mlive2.febc.net:1935/live/gjlive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLKW-FM (FEBC Mokpo) (South Korea)
+https://mlive3.febc.net/live5/mplive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLKX(-AM) (FEBC Seoul) (South Korea)
+http://mlive2.febc.net:1935/live/seoulam/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLKX-FM (FEBC Seoul) (South Korea)
 http://mlive2.febc.net:1935/live/seoulfmapp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hJM5H2X4/cbss.png" group-title="World Radio" is-radio:"true",HLKY (CBS Standard FM) (South Korea)
@@ -508,6 +524,12 @@ https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8
 https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/S4zX25G7/ebs.png" group-title="World Radio" is-radio:"true",HLQL-FM (EBS Radio) (South Korea)
 https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLQQ-FM (FEBC Busan) (South Korea)
+http://mlive2.febc.net:1935/live/bsfebc/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLQR-FM (FEBC Ulsan) (South Korea)
+https://mlive3.febc.net/live5/uslive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/c5kxJ7N/ytn.png" group-title="World Radio" is-radio:"true",HLQV-FM (YTN Radio) (South Korea)
+https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fzp8kpnJ/tbs.png" group-title="World Radio" is-radio:"true",HLST-FM (TBS FM) (South Korea)
 https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist_b414000.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pvYhdZdb/nhk.png" group-title="World Radio" is-radio:"true",JOAK (NHK AM) (Japan)
@@ -530,8 +552,6 @@ https://rthkaudio3-lh.akamaihd.net/i/radio3_1@355866/master.m3u8
 https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/d4Z7Lg1q/vok.png" group-title="World Radio" is-radio:"true",Voice Of Korea (North Korea)
 https://stream.intchoson.com/vok/main_stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/c5kxJ7N/ytn.png" group-title="World Radio" is-radio:"true",YTN Radio (South Korea)
-https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5QatZeQ.png" group-title="Vietnam - World TV", Asian Food Network
 https://live.fptplay53.net/fnxhd2/afchd_vhls.smil/chunklist_b5000000.m3u8
