@@ -532,6 +532,8 @@ http://mlive2.febc.net:1935/live/bsfebc/playlist.m3u8
 https://mlive3.febc.net/live5/uslive/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/c5kxJ7N/ytn.png" group-title="World Radio" is-radio:"true",HLQV-FM (YTN Radio) (South Korea)
 https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/01UmXRe.png" group-title="World Radio" is-radio:"true",HLSG-FM (BBS Radio) (South Korea)
+https://bbslive.clouducs.com/bbsradio-mlive/radio.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fzp8kpnJ/tbs.png" group-title="World Radio" is-radio:"true",HLST-FM (TBS FM) (South Korea)
 https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist_b414000.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/n8fCphLf/tbs.png" group-title="World Radio" is-radio:"true",HLSW-FM (TBS eFM) (South Korea)
