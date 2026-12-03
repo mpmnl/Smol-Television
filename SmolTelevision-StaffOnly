@@ -505,8 +505,12 @@ https://vod.mbceg.co.kr:8443/amlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/s9pq0HKT/MBC-Gangwon-Yeongdong-2022.png" group-title="World Radio" is-radio:"true",HLAQ-FM (MBC Gangwon-Yeongdong FM4U) (South Korea)
 https://vod.mbceg.co.kr:8443/fmlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/k2yRrTGp/Yeosu-MBC-Radio.png" group-title="World Radio" is-radio:"true",HLAT-SFM (Yeosu MBC Standard FM) (South Korea)
-http://stream.yubinet.com:1935/live/_definst_/Radio_Am/playlist.m3u8
+https://5c3639aa99149.streamlock.net/%ED%91%9C%EC%A4%80FM/%ED%91%9C%EC%A4%80FM/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zVWW3DPt/Yeosu-MBC-FM4-U.png" group-title="World Radio" is-radio:"true",HLAT-FM (Yeosu MBC FM4U) (South Korea)
+https://5c3639aa99149.streamlock.net/FM4U/FM4U/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CKMfGG5N/Pohang-MBC-Standard-FM.png" group-title="World Radio" is-radio:"true",HLAV-SFM (Pohang MBC Standard FM) (South Korea)
+http://stream.yubinet.com:1935/live/_definst_/Radio_Am/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LKcvHGY/Pohang-MBC-FM4-U.png" group-title="World Radio" is-radio:"true",HLAV-FM (Pohang MBC FM4U) (South Korea)
 http://stream.yubinet.com:1935/live/_definst_/Radio_Fm/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Q3JHkvcC/Andong-MBC-Radio.png" group-title="World Radio" is-radio:"true",HLAW-SFM (Andong MBC Standard FM) (South Korea)
 https://live.andongmbc.co.kr/live/amlive/playlist.m3u8
