@@ -488,16 +488,52 @@ http://live-icy.dr.dk/A/A29H.mp3
 http://live-icy.dr.dk/A/A22L.mp3
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLAD-FM (FEBC Daejeon) (South Korea)
 http://mlive2.febc.net:1935/live/djlive/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nqRWpUu.png" group-title="World Radio" is-radio:"true",HLAW-SFM (Andong MBC Radio 1) (South Korea)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/spKMX48Q/Jeju-MBC-Standard-FM.png" group-title="World Radio" is-radio:"true",HLAJ-SFM (Jeju MBC Standard FM) (South Korea)
+https://onairfm.jejumbc.com/hls/onairfmjejumbc/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DfTSrD3p/Jeju-MBC-FM4-U.png" group-title="World Radio" is-radio:"true",HLAJ-FM (Jeju MBC FM4U) (South Korea)
+https://onairsfm.jejumbc.com/hls/onairsfmjejumbc/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3YpLJSJw/Mokpo-MBC-Standard-FM.png" group-title="World Radio" is-radio:"true",HLAM-SFM (Mokpo MBC Standard FM) (South Korea)
+https://vod.mpmbc.co.kr/live/encoder-am/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWWcCjnj/Mokpo-MBC-FM4-U.png" group-title="World Radio" is-radio:"true",HLAM-FM (Mokpo MBC FM4U) (South Korea)
+https://vod.mpmbc.co.kr/live/encoder-fm/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9mLDgSbd/Chuncheon-MBC-Radio.png" group-title="World Radio" is-radio:"true",HLAN-SFM (Chuncheon MBC Standard FM) (South Korea)
+https://stream.chmbc.co.kr/radio1/fm1_aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TqJhxN9X/Chuncheon-MBC-FM4-U.png" group-title="World Radio" is-radio:"true",HLAN-FM (Chuncheon MBC FM4U) (South Korea)
+https://stream.chmbc.co.kr/radio2/fm2_aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/s9pq0HKT/MBC-Gangwon-Yeongdong-2022.png" group-title="World Radio" is-radio:"true",HLAQ-SFM (MBC Gangwon-Yeongdong Standard FM) (South Korea)
+https://vod.mbceg.co.kr:8443/amlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/s9pq0HKT/MBC-Gangwon-Yeongdong-2022.png" group-title="World Radio" is-radio:"true",HLAQ-FM (MBC Gangwon-Yeongdong FM4U) (South Korea)
+https://vod.mbceg.co.kr:8443/fmlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k2yRrTGp/Yeosu-MBC-Radio.png" group-title="World Radio" is-radio:"true",HLAT-SFM (Yeosu MBC Standard FM) (South Korea)
+http://stream.yubinet.com:1935/live/_definst_/Radio_Am/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zVWW3DPt/Yeosu-MBC-FM4-U.png" group-title="World Radio" is-radio:"true",HLAT-FM (Yeosu MBC FM4U) (South Korea)
+http://stream.yubinet.com:1935/live/_definst_/Radio_Fm/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Q3JHkvcC/Andong-MBC-Radio.png" group-title="World Radio" is-radio:"true",HLAW-SFM (Andong MBC Standard FM) (South Korea)
 https://live.andongmbc.co.kr/live/amlive/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nqRWpUu.png" group-title="World Radio" is-radio:"true",HLAW-FM (Andong MBC Radio 2) (South Korea)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1wxm27T/Andong-MBC-FM4-U.png" group-title="World Radio" is-radio:"true",HLAW-FM (Andong MBC FM4U) (South Korea)
 https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BWH8Nzs/MBC-Chungbuk-2016.png" group-title="World Radio" is-radio:"true",HLAX-SFM (Chungbuk MBC Standard FM) (South Korea)
+https://mbccbp.coreit.co.kr/radio_stfm/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BWH8Nzs/MBC-Chungbuk-2016.png" group-title="World Radio" is-radio:"true",HLAX-FM (Chungbuk MBC FM4U) (South Korea)
+https://mbccbp.coreit.co.kr/radio_fm/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLAZ-FM (FEBC Jeju) (South Korea)
 http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Zzzz30ss/jc.png" group-title="World Radio" is-radio:"true",HLCL-FM (Jeonnam CBS Standard FM) (South Korea)
 https://m-aac.cbs.co.kr/jeonnam/_definst_/jeonnam.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/k6KRTDpW/cbsg.png" group-title="World Radio" is-radio:"true",HLCL-SFM (Gwangju CBS Standard FM) (South Korea)
 https://m-aac.cbs.co.kr/gwangju/_definst_/gwangju.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4nC4hvkW/Daejeon-MBC-Radio.png" group-title="World Radio" is-radio:"true",HLCQ-SFM (Daejeon MBC Standard FM) (South Korea)
+https://ns1.tjmbc.co.kr/live_am/live_am.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/m5LsQnPz/Daejeon-MBC-FM4-U.png" group-title="World Radio" is-radio:"true",HLCQ-FM (Daejeon MBC FM4U) (South Korea)
+https://ns1.tjmbc.co.kr/live_fm/live_fm.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hRKYKB1m/Daegu-MBC-Radio.png" group-title="World Radio" is-radio:"true",HLCT-SFM (Daegu MBC Standard FM) (South Korea)
+https://5ee1ec6f32118.streamlock.net/amradio/am/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GftKwZ7P/Daegu-MBC-FM4-U.png" group-title="World Radio" is-radio:"true",HLCT-FM (Daegu MBC FM4U) (South Korea)
+https://5ee1ec6f32118.streamlock.net/fmradio/fm/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/84ggk2kn/Jeonju-MBC-Radio.png" group-title="World Radio" is-radio:"true",HLCX-SFM (Jeonju MBC Standard FM) (South Korea)
+https://live.jmbc.co.kr/live/am_live.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39zLnhkv/Jeonju-MBC-FM4-U.png" group-title="World Radio" is-radio:"true",HLCX-FM (Jeonju MBC FM4U) (South Korea)
+https://live.jmbc.co.kr/live/fm_live.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLDD-FM (FEBC Changwon) (South Korea)
 http://mlive2.febc.net:1935/live/cwlive/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Srsw4Mi.png" group-title="World Radio" is-radio:"true",HLDH-FM (KBC MyFM) (South Korea)
@@ -514,7 +550,7 @@ http://mlive2.febc.net:1935/live/gjlive/playlist.m3u8
 https://mlive3.febc.net/live/jndblive/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLKW-FM (FEBC Mokpo) (South Korea)
 https://mlive3.febc.net/live5/mplive/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLKX(-AM) (FEBC Seoul) (South Korea)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLKX (FEBC Seoul) (South Korea)
 http://mlive2.febc.net:1935/live/seoulam/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yMc3cKG/fe.png" group-title="World Radio" is-radio:"true",HLKX-FM (FEBC Seoul) (South Korea)
 http://mlive2.febc.net:1935/live/seoulfmapp/playlist.m3u8
@@ -538,10 +574,38 @@ https://bbslive.clouducs.com/bbsradio-mlive/radio.stream/playlist.m3u8
 https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist_b414000.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/n8fCphLf/tbs.png" group-title="World Radio" is-radio:"true",HLSW-FM (TBS eFM) (South Korea)
 https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/pvYhdZdb/nhk.png" group-title="World Radio" is-radio:"true",JOAK (NHK AM) (Japan)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pvYhdZdb/nhk.png" group-title="World Radio" is-radio:"true",JOAK (NHK Tokyo AM) (Japan)
 https://simul2.drdi.st.nhk/live/3/joined/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/4Rx15Rt3/NHK-FM-2024-svg.png" group-title="World Radio" is-radio:"true",JOAK-FM (NHK FM) (Japan)
-https://simul2.drdi.st.nhk/live/5/joined/master.m3u8?hdnts=
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4Rx15Rt3/NHK-FM-2024-svg.png" group-title="World Radio" is-radio:"true",JOAK-FM (NHK Tokyo FM) (Japan)
+https://simul2.drdi.st.nhk/live/5/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pvYhdZdb/nhk.png" group-title="World Radio" is-radio:"true",JOBK (NHK Osaka AM) (Japan)
+https://simul2.drdi.st.nhk/live/12/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4Rx15Rt3/NHK-FM-2024-svg.png" group-title="World Radio" is-radio:"true",JOBK-FM (NHK Osaka FM) (Japan)
+https://simul2.drdi.st.nhk/live/13/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pvYhdZdb/nhk.png" group-title="World Radio" is-radio:"true",JOCK (NHK Nagoya AM) (Japan)
+https://simul2.drdi.st.nhk/live/10/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4Rx15Rt3/NHK-FM-2024-svg.png" group-title="World Radio" is-radio:"true",JOCK-FM (NHK Nagoya FM) (Japan)
+https://simul2.drdi.st.nhk/live/11/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pvYhdZdb/nhk.png" group-title="World Radio" is-radio:"true",JOFK (NHK Hiroshima AM) (Japan)
+https://simul2.drdi.st.nhk/live/14/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4Rx15Rt3/NHK-FM-2024-svg.png" group-title="World Radio" is-radio:"true",JOFK-FM (NHK Hiroshima FM) (Japan)
+https://simul2.drdi.st.nhk/live/15/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pvYhdZdb/nhk.png" group-title="World Radio" is-radio:"true",JOHK (NHK Sendai AM) (Japan)
+https://simul2.drdi.st.nhk/live/8/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4Rx15Rt3/NHK-FM-2024-svg.png" group-title="World Radio" is-radio:"true",JOHK-FM (NHK Sendai FM) (Japan)
+https://simul2.drdi.st.nhk/live/9/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pvYhdZdb/nhk.png" group-title="World Radio" is-radio:"true",JOIK (NHK Sapporo AM) (Japan)
+https://simul2.drdi.st.nhk/live/6/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4Rx15Rt3/NHK-FM-2024-svg.png" group-title="World Radio" is-radio:"true",JOIK-FM (NHK Sapporo FM) (Japan)
+https://simul2.drdi.st.nhk/live/7/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pvYhdZdb/nhk.png" group-title="World Radio" is-radio:"true",JOLK (NHK Fukuoka AM) (Japan)
+https://simul2.drdi.st.nhk/live/18/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4Rx15Rt3/NHK-FM-2024-svg.png" group-title="World Radio" is-radio:"true",JOLK-FM (NHK Fukuoka FM) (Japan)
+https://simul2.drdi.st.nhk/live/19/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pvYhdZdb/nhk.png" group-title="World Radio" is-radio:"true",JOZK (NHK Matsuyama AM) (Japan)
+https://simul2.drdi.st.nhk/live/16/joined/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4Rx15Rt3/NHK-FM-2024-svg.png" group-title="World Radio" is-radio:"true",JOXK-FM (NHK Matsuyama FM) (Japan)
+https://simul2.drdi.st.nhk/live/17/joined/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xK3bJdNZ/no.png" group-title="World Radio" is-radio:"true",Korean Central Broadcasting Station (KCBS-1) (North Korea)
 https://live.koryocdn.org/kcbs/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xK3bJdNZ/no.png" group-title="World Radio" is-radio:"true",Korean Central Broadcasting Station (KCBS-2) (North Korea)
