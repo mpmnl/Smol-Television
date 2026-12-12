@@ -1479,6 +1479,8 @@ https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
 https://linear-710.frequency.stream/dist/stirr/710/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sdLMhXyz/kbsi.png" group-title="USA",KBSI 23.1
 https://live.field59.com/kbsi/kbsi1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/chmggyBY/kbzk.png" group-title="USA",KBZK 7.1
+https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/LzfCFPXc/kcci.png" group-title="USA",KCCI 8.1
 https://aegis-cloudfront-1.tubi.video/8d1f164d-34ef-4f70-b948-ae33826a0aaa/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/5hVTwGck/kcpq.png" group-title="USA",KCPQ 13.1
@@ -1501,6 +1503,8 @@ https://aegis-cloudfront-1.tubi.video/a53514a7-f2aa-4d34-802e-c2b5594fc0d7/playl
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/c4067ddc-0e67-4928-b7ec-624481f721a6.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/LDR3fVP9/kivi.png" group-title="USA",KIVI-TV 6.1
 https://amg01438-amg01438c5-vizio-us-10929.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/QjFghTSM/kjrh.png" group-title="USA",KJRH-TV 2.1
+https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MWvoICD.png" group-title="USA",KMGH-TV 7.1
 https://content.uplynk.com/channel/64ca339f04964a5e961c3207a7771bf1.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/G3Nnny92/kmov.png" group-title="USA",KMOV 4.1
@@ -1517,6 +1521,8 @@ https://nbculocallive.akamaized.net/hls/live/2037098/sandiego/stream1/master.m3u
 https://d368vp0qqzvkid.cloudfront.net/11603/88889711/hls/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/43s7KXt.png" group-title="USA",KNXV-TV 68.1
 https://aegis-cloudfront-1.tubi.video/e923f4ce-7229-4e01-a25e-d453993dab82/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JW6K32TJ/koaa.png" group-title="USA",KOAA-TV 5.1
+https://amg01438-amg01438c11-vizio-us-10928.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRCPW2fn/koat.png" group-title="USA",KOAT-TV 7.1
 https://aegis-cloudfront-1.tubi.video/2dba5dd9-4097-45e3-b169-56735cc48476/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GfhXpW3c/kob.png" group-title="USA",KOB-DT1
@@ -1535,6 +1541,8 @@ https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
 https://content.uplynk.com/channel/e72660594b7a4182982af1690609683d.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mKF6FjX/kriv.png" group-title="USA",KRIV 26.1
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rKF217Nz/krtv.png" group-title="USA",KRTV 3.1
+https://amg01438-amg01438c36-vizio-us-10859.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/S4ZHrt36/Fox10.png" group-title="USA",KSAZ-TV 10.1
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/TDn0z6VY/ksbw.png" group-title="USA",KSBW 8.1
@@ -1547,12 +1555,18 @@ https://content.uplynk.com/channel/50d0fa1b042945a3a4f550f9b8412c83.m3u8
 https://linear-708.frequency.stream/dist/stirr/708/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tMf4W95r/kstp.png" group-title="USA",KSTP-TV 5.1
 https://amg01942-amg01942c2-stirr-us-10173.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1fdYbYvH/kstu.png" group-title="USA",KSTU 13.1
+https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/gMM7mPmz/KTBC.png" group-title="USA",KTBC 7.1
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ktbc-lgus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/5xtwG4Ds/KTNV.png" group-title="USA",KTNV-TV 33.1
 https://content.uplynk.com/channel/39919d3f7a074eefa8bf579214e952f9.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Y4kh6qy4/kttv.png" group-title="USA",KTTV 11.1
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/whNkyFpy/ktvh.png" group-title="USA",KTVH-DT 12.1
+https://amg01438-amg01438c26-vizio-us-10902.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8nbJ9f6b/ktvq.png" group-title="USA",KTVQ 2.1
+https://amg01438-amg01438c27-vizio-us-10895.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/20TpcmCC/ktvu.png" group-title="USA",KTVU 4.1
 https://aegis-cloudfront-1.tubi.video/8d9284ec-c451-4e51-a1d4-d16e5c8972af/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JRrVWQJZ/kutv.png" group-title="USA",KUTV 2.1
@@ -1611,6 +1625,8 @@ https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u
 https://amg01942-amg01942c3-stirr-us-10196.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7dKn07cy/wedq.png" group-title="USA",WEDQ 3.4
 https://wedqdt4.lls.pbs.org/wedqdt4-hls.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k2Hr0pwc/wews.png" group-title="USA",WEWS-TV 5.1
+https://amg01438-amg01438c1-vizio-us-10865.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0VQNv81t/wfor.png" group-title="USA",WFOR-TV 4.1
 http://190.11.225.124:5000/live/cbs_hd/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/vCCPNp9L/wfld.png" group-title="USA",WFLD 50.1
@@ -1667,6 +1683,8 @@ https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8
 https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/d0Lx1VZv/wsoc.png" group-title="USA",WSOC-TV 9.1
 https://aegis-cloudfront-1.tubi.video/d864a20b-85bb-41bc-8fbe-6c9d8a88a32d/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7r1qvy7/wtkr.png" group-title="USA",WTKR 3.1
+https://amg01438-amg01438c24-vizio-us-10860.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/FkW0xgwy/wtmj.png" group-title="USA",WTMJ-TV 4.1
 https://aegis-cloudfront-1.tubi.video/d4d923f2-17de-4371-b86d-43490499bcdb/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4wfrc4gq/wtmo.png" group-title="USA",WTMO-CD 31.1
@@ -1691,3 +1709,5 @@ https://d368vp0qqzvkid.cloudfront.net/11603/88889707/hls/master.m3u8?ads.xumo_ch
 https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tpCJ18rv/wxii.png" group-title="USA",WXII-TV 20.1
 https://aegis-cloudfront-1.tubi.video/54b357b4-bf4b-4356-97b4-b1acb6ab62f7/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5Wk6bNmp/wxxv.png" group-title="USA",WXXV 25.1
+https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8
