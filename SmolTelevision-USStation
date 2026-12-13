@@ -2,6 +2,8 @@
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mCJkGqXq/kaal.png",KAAL 4.1
 https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/074NLFH/katc.png",KATC 3.1
+https://amg01438-amg01438c4-vizio-us-10920.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hxnTCXqC/katu.png",KATU 32.1
 https://linear-710.frequency.stream/dist/stirr/710/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sdLMhXyz/kbsi.png",KBSI 23.1
