@@ -96,6 +96,8 @@ https://amg01438-amg01438c27-vizio-us-10895.playouts.now.amagi.tv/playlist.m3u8
 https://aegis-cloudfront-1.tubi.video/8d9284ec-c451-4e51-a1d4-d16e5c8972af/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JRrVWQJZ/kutv.png",KUTV 2.1
 https://linear-707.frequency.stream/dist/stirr/707/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/F46ndwWk/kvie.png",KVIE 6.1
+https://kviedt2.lls.pbs.org/kviedt2-hls.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/vvLZRy0b/kwtv.png",KWTV-DT 9.1
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/e48409e7-672d-42f2-b5e0-ebb6744b0425.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q35THDSB/KXAS.png",KXAS-TV 5.1
@@ -121,6 +123,8 @@ https://townnews.g-mana.live/media/4efc62fa-ad0b-445c-a839-4d1e7636988e/main.m3u
 https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7xzMkhsr/wciv.png",WCIV 36.1
 https://linear-700.frequency.stream/dist/stirr/700/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/99KcyCwg/wcpo.png",WCPO-TV 9.1
+https://amg01438-amg01438c29-vizio-us-10903.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1tH4fVgJ/WCVB.png",WCVB-TV 50.1
 https://aegis-cloudfront-1.tubi.video/c2e3094d-ad56-4c5f-9655-cd80df71fbab/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/TBSrDv0S/wdef.png",WDEF-TV 12.1
